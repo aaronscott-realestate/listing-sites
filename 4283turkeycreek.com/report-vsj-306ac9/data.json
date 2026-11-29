@@ -173,15 +173,15 @@
   {
    "n": "YouTube",
    "p": "yt",
-   "sl": "Thanksgiving week",
-   "st": "sched",
+   "sl": "Published Nov 28",
+   "st": "live",
    "th": "s_pc1",
    "w": "Full postcard collection video"
   },
   {
    "n": "Google Ads",
    "p": "g",
-   "sl": "Thanksgiving week",
+   "sl": "Up next",
    "st": "sched",
    "th": "s_pcmap",
    "w": "YouTube video ad"
@@ -369,6 +369,16 @@
   {
    "n": "Mailchimp",
    "p": "mc",
+   "r": 3372,
+   "rl": "agents",
+   "sl": "Sent Nov 28",
+   "st": "live",
+   "th": "primary",
+   "w": "Middle Tennessee agent email, fifth send (Enjoy Thanksgiving Weekend)"
+  },
+  {
+   "n": "Mailchimp",
+   "p": "mc",
    "sl": "Up next · 13,900+ agents",
    "st": "sched",
    "th": "shop",
@@ -465,6 +475,10 @@
      "t": "“Celebrate Turkey Week” email to 3,389 Middle Tennessee agents"
     },
     {
+     "s": "Sent Nov 28",
+     "t": "“Enjoy Thanksgiving Weekend” email to 3,372 Middle Tennessee agents"
+    },
+    {
      "s": "Sent Nov 1",
      "t": "Email to 1,320 out-of-state relocation agents"
     },
@@ -480,7 +494,7 @@
    "n": "Full launch"
   },
   {
-   "d": "Nov 6 – Thanksgiving week",
+   "d": "Nov 6 – today",
    "items": [
     {
      "s": "Original artwork from the listing photos, one card per room, view and story",
@@ -499,7 +513,7 @@
      "t": "Two new Meta ad campaigns"
     },
     {
-     "s": "Premieres Thanksgiving week with a Google video ad",
+     "s": "Premiered on YouTube Nov 28",
      "t": "Full-collection YouTube video"
     }
    ],
@@ -558,7 +572,7 @@
  "reach": [
   {
    "l": "Middle Tennessee agents",
-   "v": 13777
+   "v": 17149
   },
   {
    "l": "Out-of-state relocation agents",
@@ -570,7 +584,7 @@
   }
  ],
  "reachNote": "",
- "rev": "2026-11-24T10:58:00.000Z",
+ "rev": "2026-11-29T10:56:16.000Z",
  "snips": [
   {
    "k": "s_swimspa",
@@ -701,9 +715,9 @@
  "start": "2026-10-29",
  "timeline": [
   {
-   "d": "Thanksgiving week",
+   "d": "Up next",
    "next": true,
-   "t": "Full postcard collection premieres on YouTube with a Google video ad"
+   "t": "Google video ad for the full postcard collection on YouTube"
   },
   {
    "d": "Up next",
@@ -714,6 +728,14 @@
    "d": "Up next",
    "next": true,
    "t": "Email to all 13,900+ out-of-state relocation agents (Los Angeles, Ventura, Orange County, San Diego)"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "“Enjoy Thanksgiving Weekend at Turkey Creek” email sent to 3,372 Middle Tennessee agents"
+  },
+  {
+   "d": "2026-11-28",
+   "t": "Full Turkey Creek Postcard Collection video premiered on YouTube"
   },
   {
    "d": "2026-11-20",
@@ -823,7 +845,7 @@
   "Mailchimp Reports",
   "Buffer Analytics"
  ],
- "updatedAt": "2026-11-24",
+ "updatedAt": "2026-11-29",
  "videoAssets": 14,
  "voices": [
   "Five acres off Turkey Creek Road, and the first thing you notice is how quiet it gets past the gate.",
