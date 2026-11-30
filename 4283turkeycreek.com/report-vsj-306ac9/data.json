@@ -77,6 +77,16 @@
  ],
  "channels": [
   {
+   "n": "Meta Ads",
+   "p": "meta",
+   "r": 1214,
+   "rl": "reached",
+   "sl": "Delivered",
+   "st": "done",
+   "th": "s_pc1",
+   "w": "Thanksgiving from Turkey Creek boosted post"
+  },
+  {
    "n": "Facebook",
    "p": "fb",
    "sl": "Published Nov 10",
@@ -584,7 +594,7 @@
   }
  ],
  "reachNote": "",
- "rev": "2026-11-29T10:56:16.000Z",
+ "rev": "2026-11-30T10:56:01.000Z",
  "snips": [
   {
    "k": "s_swimspa",
@@ -689,6 +699,11 @@
    "v": 27144
   },
   {
+   "l": "Thanksgiving from Turkey Creek boost",
+   "src": "Aaron, Meta boost screenshot Nov 29 (1,483 impressions)",
+   "v": 1214
+  },
+  {
    "l": "Meta listing ads",
    "v": 5678
   },
@@ -728,6 +743,10 @@
    "d": "Up next",
    "next": true,
    "t": "Email to all 13,900+ out-of-state relocation agents (Los Angeles, Ventura, Orange County, San Diego)"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "“Thanksgiving from Turkey Creek” boosted post on Facebook and Instagram reached 1,214 people"
   },
   {
    "d": "2026-11-28",
@@ -845,7 +864,7 @@
   "Mailchimp Reports",
   "Buffer Analytics"
  ],
- "updatedAt": "2026-11-29",
+ "updatedAt": "2026-11-30",
  "videoAssets": 14,
  "voices": [
   "Five acres off Turkey Creek Road, and the first thing you notice is how quiet it gets past the gate.",
