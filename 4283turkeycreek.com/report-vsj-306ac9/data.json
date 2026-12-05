@@ -147,7 +147,7 @@
   {
    "n": "Meta Ads",
    "p": "meta",
-   "r": 6423,
+   "r": 10772,
    "rl": "reached",
    "sl": "Delivered",
    "st": "done",
@@ -157,7 +157,7 @@
   {
    "n": "Meta Ads",
    "p": "meta",
-   "r": 1061,
+   "r": 2382,
    "rl": "reached",
    "sl": "Delivered",
    "st": "done",
@@ -594,7 +594,7 @@
   }
  ],
  "reachNote": "",
- "rev": "2026-12-04T11:58:15.000Z",
+ "rev": "2026-12-05T11:58:22.000Z",
  "snips": [
   {
    "k": "s_swimspa",
@@ -719,11 +719,11 @@
   },
   {
    "l": "Postcard campaign ads (18 miles around Spring Hill)",
-   "v": 6423
+   "v": 10772
   },
   {
    "l": "Postcard retargeting ads (Tennessee contacts)",
-   "v": 1061
+   "v": 2382
   }
  ],
  "socialNote": "Reach from every Facebook and Instagram post, boost, ad, Reel and YouTube video adds in as each reports",
@@ -864,7 +864,7 @@
   "Mailchimp Reports",
   "Buffer Analytics"
  ],
- "updatedAt": "2026-12-04",
+ "updatedAt": "2026-12-05",
  "videoAssets": 14,
  "voices": [
   "Five acres off Turkey Creek Road, and the first thing you notice is how quiet it gets past the gate.",
