@@ -389,6 +389,16 @@
   {
    "n": "Mailchimp",
    "p": "mc",
+   "r": 3340,
+   "rl": "agents",
+   "sl": "Sent Dec 6",
+   "st": "live",
+   "th": "pasture",
+   "w": "Middle Tennessee agent email, sixth send (Five Private Acres)"
+  },
+  {
+   "n": "Mailchimp",
+   "p": "mc",
    "sl": "Up next · 13,900+ agents",
    "st": "sched",
    "th": "shop",
@@ -489,6 +499,10 @@
      "t": "“Enjoy Thanksgiving Weekend” email to 3,372 Middle Tennessee agents"
     },
     {
+     "s": "Sent Dec 6",
+     "t": "“Five Private Acres” email to 3,340 Middle Tennessee agents"
+    },
+    {
      "s": "Sent Nov 1",
      "t": "Email to 1,320 out-of-state relocation agents"
     },
@@ -582,7 +596,7 @@
  "reach": [
   {
    "l": "Middle Tennessee agents",
-   "v": 17149
+   "v": 20489
   },
   {
    "l": "Out-of-state relocation agents",
@@ -594,7 +608,7 @@
   }
  ],
  "reachNote": "",
- "rev": "2026-12-06T11:58:14.000Z",
+ "rev": "2026-12-07T11:58:15.000Z",
  "snips": [
   {
    "k": "s_swimspa",
@@ -745,6 +759,10 @@
    "t": "Email to all 13,900+ out-of-state relocation agents (Los Angeles, Ventura, Orange County, San Diego)"
   },
   {
+   "d": "2026-12-06",
+   "t": "“Five Private Acres, a Hilltop View and Room for the Animals” email sent to 3,340 Middle Tennessee agents"
+  },
+  {
    "d": "2026-11-29",
    "t": "“Thanksgiving from Turkey Creek” boosted post on Facebook and Instagram reached 1,214 people"
   },
@@ -864,7 +882,7 @@
   "Mailchimp Reports",
   "Buffer Analytics"
  ],
- "updatedAt": "2026-12-06",
+ "updatedAt": "2026-12-07",
  "videoAssets": 14,
  "voices": [
   "Five acres off Turkey Creek Road, and the first thing you notice is how quiet it gets past the gate.",
