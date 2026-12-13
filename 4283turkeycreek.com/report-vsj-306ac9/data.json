@@ -399,6 +399,16 @@
   {
    "n": "Mailchimp",
    "p": "mc",
+   "r": 3318,
+   "rl": "agents",
+   "sl": "Sent Dec 12",
+   "st": "live",
+   "th": "drone",
+   "w": "Middle Tennessee agent email, seventh send (The Drive Home)"
+  },
+  {
+   "n": "Mailchimp",
+   "p": "mc",
    "sl": "Up next · 13,900+ agents",
    "st": "sched",
    "th": "shop",
@@ -503,6 +513,10 @@
      "t": "“Five Private Acres” email to 3,340 Middle Tennessee agents"
     },
     {
+     "s": "Sent Dec 12",
+     "t": "“The Drive Home” email to 3,318 Middle Tennessee agents"
+    },
+    {
      "s": "Sent Nov 1",
      "t": "Email to 1,320 out-of-state relocation agents"
     },
@@ -596,7 +610,7 @@
  "reach": [
   {
    "l": "Middle Tennessee agents",
-   "v": 20489
+   "v": 23807
   },
   {
    "l": "Out-of-state relocation agents",
@@ -608,7 +622,7 @@
   }
  ],
  "reachNote": "",
- "rev": "2026-12-12T11:58:04.000Z",
+ "rev": "2026-12-13T11:58:12.000Z",
  "snips": [
   {
    "k": "s_swimspa",
@@ -759,6 +773,10 @@
    "t": "Email to all 13,900+ out-of-state relocation agents (Los Angeles, Ventura, Orange County, San Diego)"
   },
   {
+   "d": "2026-12-12",
+   "t": "“What Your Buyers Ask on the Drive Home from Turkey Creek” email sent to 3,318 Middle Tennessee agents"
+  },
+  {
    "d": "2026-12-06",
    "t": "“Five Private Acres, a Hilltop View and Room for the Animals” email sent to 3,340 Middle Tennessee agents"
   },
@@ -882,7 +900,7 @@
   "Mailchimp Reports",
   "Buffer Analytics"
  ],
- "updatedAt": "2026-12-12",
+ "updatedAt": "2026-12-13",
  "videoAssets": 14,
  "voices": [
   "Five acres off Turkey Creek Road, and the first thing you notice is how quiet it gets past the gate.",
