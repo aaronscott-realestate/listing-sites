@@ -1,7 +1,7 @@
 {
  "_note": "pre = 2 Meta campaigns + 7 agent post campaigns + office email + pre-listing email",
  "actions": {
-  "launch": 25,
+  "launch": 26,
   "pre": 11
  },
  "address": "4283 Turkey Creek Rd",
@@ -261,7 +261,7 @@
   {
    "n": "Meta Ads",
    "p": "meta",
-   "r": 4503,
+   "r": 5377,
    "rl": "reached",
    "sl": "Delivered",
    "st": "done",
@@ -271,7 +271,7 @@
   {
    "n": "Meta Ads",
    "p": "meta",
-   "r": 5678,
+   "r": 6912,
    "rl": "reached",
    "sl": "Delivered",
    "st": "done",
@@ -409,6 +409,16 @@
   {
    "n": "Mailchimp",
    "p": "mc",
+   "r": 3305,
+   "rl": "agents",
+   "sl": "Sent Dec 20",
+   "st": "live",
+   "th": "front",
+   "w": "Middle Tennessee agent email, eighth send (Christmas Week)"
+  },
+  {
+   "n": "Mailchimp",
+   "p": "mc",
    "sl": "Up next · 13,900+ agents",
    "st": "sched",
    "th": "shop",
@@ -517,6 +527,10 @@
      "t": "“The Drive Home” email to 3,318 Middle Tennessee agents"
     },
     {
+     "s": "Sent Dec 20",
+     "t": "“Christmas Week at Turkey Creek” email to 3,305 Middle Tennessee agents"
+    },
+    {
      "s": "Sent Nov 1",
      "t": "Email to 1,320 out-of-state relocation agents"
     },
@@ -610,7 +624,7 @@
  "reach": [
   {
    "l": "Middle Tennessee agents",
-   "v": 23807
+   "v": 27112
   },
   {
    "l": "Out-of-state relocation agents",
@@ -622,7 +636,7 @@
   }
  ],
  "reachNote": "",
- "rev": "2026-12-20T11:58:23.000Z",
+ "rev": "2026-12-21T11:58:29.000Z",
  "snips": [
   {
    "k": "s_swimspa",
@@ -733,7 +747,7 @@
   },
   {
    "l": "Meta listing ads",
-   "v": 5678
+   "v": 6912
   },
   {
    "basis": "7 agent post campaigns x 450 + FB Just Listed 450 + IG Just Listed 300 + IG Story 150 + LinkedIn 300 + Google Business Profile 300 = 4,650, rounded down. Conservative per-post organic reach for an agent account; Reel and YouTube not counted until confirmed posted. Replace with Meta Insights total when Aaron sends it. + Nov 10 swim-spa post: Facebook profile 450 + business page 450 + LinkedIn 300 + Google Business Profile 300 = 1,500.",
@@ -743,7 +757,7 @@
   },
   {
    "l": "Retargeting ads",
-   "v": 4503
+   "v": 5377
   },
   {
    "l": "Postcard campaign ads (18 miles around Spring Hill)",
@@ -771,6 +785,10 @@
    "d": "Up next",
    "next": true,
    "t": "Email to all 13,900+ out-of-state relocation agents (Los Angeles, Ventura, Orange County, San Diego)"
+  },
+  {
+   "d": "2026-12-20",
+   "t": "“Christmas Week at Turkey Creek” email sent to 3,305 Middle Tennessee agents"
   },
   {
    "d": "2026-12-12",
@@ -900,7 +918,7 @@
   "Mailchimp Reports",
   "Buffer Analytics"
  ],
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "videoAssets": 14,
  "voices": [
   "Five acres off Turkey Creek Road, and the first thing you notice is how quiet it gets past the gate.",
